@@ -1,0 +1,6 @@
+datos/
+__pycache__/
+*.pyc
+publico/_prueba.html
+# Se genera con: python preparar.py
+publico/index.html
